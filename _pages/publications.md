@@ -5,45 +5,50 @@ permalink: /publications/
 author_profile: true
 ---
 
-  You can also find my articles on <u><a href="https://scholar.google.com/citations?user=JsXiefkAAAAJ&hl=it" target="_blank">my Google Scholar profile</a>.</u>
+<p class="page-intro">Journal articles, conference papers and preprints, newest first. Code is linked where available.</p>
+
+<p class="cta-row">
+  <a class="btn btn--primary" href="https://scholar.google.com/citations?user=JsXiefkAAAAJ&hl=it" target="_blank">Google Scholar profile</a>
+  <a class="btn btn--inverse" href="https://orcid.org/0000-0001-7367-4354" target="_blank">ORCID</a>
+</p>
 
 
 {% include base_path %}
 
 
-## Submitted
+## 📝 Submitted
 
-<ul>
-
-<li>
-A. Varbella, D. Briens, B. Gjorgiev, <b>G. A. D'Inverno</b>, G. Sansavini, Priya Donti (2026). Physics-Informed Graph Neural Networks for Robust AC-Optimal Power Flow. <em>Under review</em>
-</li>
-
-<li> G. Masella, <b>G. A. D'Inverno</b>, M. Goldsmith, G. Rozza (2026). Evaluating passing decision-making in professional football: An enhanced MPNN approach to Receiver Selection. [<a href="https://arxiv.org/abs/2605.25696" target="_blank">arXiv</a>]. <em>Under review</em>
-</li>
+<div class="card-list"><ul>
 
 <li>
-S. N. Sadoun, <b>G. A. D'Inverno</b>, A. Boutin, F. Cottin, T. M. Laleg-Kirati (2026). From Well-Posed Inversion to Learning Design: Physics-Informed Neural Estimation for Autonomic Regulation. <em>Under review </em>. [<a href="https://arxiv.org/pdf/2606.03679" target="_blank">arXiv</a>].
+A. Varbella, D. Briens, B. Gjorgiev, <b>G. A. D'Inverno</b>, G. Sansavini, Priya Donti (2026). Physics-Informed Graph Neural Networks for Robust AC-Optimal Power Flow. <span class="badge">Under review</span>
+</li>
+
+<li> G. Masella, <b>G. A. D'Inverno</b>, M. Goldsmith, G. Rozza (2026). Evaluating passing decision-making in professional football: An enhanced MPNN approach to Receiver Selection. <span class="badge">Under review</span> [<a href="https://arxiv.org/abs/2605.25696" target="_blank">arXiv</a>]
 </li>
 
 <li>
-S. N. Sadoun, <b>G. A. D'Inverno</b>, A. Boutin, F. Cottin, T. M. Laleg-Kirati (2026). State and Unknown Input Estimation using a Left-Invertibility Constrained Neural Estimator in Delayed Autonomic Cardiac Dynamics. <em> Accepted at IFAC World Conference 2026 </em>.
+S. N. Sadoun, <b>G. A. D'Inverno</b>, A. Boutin, F. Cottin, T. M. Laleg-Kirati (2026). From Well-Posed Inversion to Learning Design: Physics-Informed Neural Estimation for Autonomic Regulation. <span class="badge">Under review</span> [<a href="https://arxiv.org/pdf/2606.03679" target="_blank">arXiv</a>].
 </li>
 
-</ul>
+<li>
+S. N. Sadoun, <b>G. A. D'Inverno</b>, A. Boutin, F. Cottin, T. M. Laleg-Kirati (2026). State and Unknown Input Estimation using a Left-Invertibility Constrained Neural Estimator in Delayed Autonomic Cardiac Dynamics. <span class="badge">Accepted · IFAC World Congress 2026</span>
+</li>
+
+</ul></div>
 
 
 
-## Published
+## 📚 Published
 
 ### Peer-reviewed journals
-<ul>
+<div class="card-list"><ul>
 
 <li> 
 F. Tamburlin, G. Canali, <b>G. A. D'Inverno</b>, N. Demo, A. Mola, G. Rozza (2026). Constraint-driven Optimization and Parametrization of Industrial NURBS Geometries via Neural Deformation Field. <em>Computer Methods in Applied Mechanics and Engineering</em>, 464, 119500. [<a href="https://doi.org/10.1016/j.cma.2026.119500" target="_blank">Paper</a>].
 </li>
 
-<li> D. Bagno, <b>G. A. D'Inverno</b>, F. Pelosi, M. L. Sampoli (2026). Planar Hermite quintic interpolants with prescribed arc length. <em>Applied Mathematics</em> and Computation, 532, 130264. [<a href="https://doi.org/10.1016/j.amc.2026.130264" target="_blank">Paper</a>].
+<li> D. Bagno, <b>G. A. D'Inverno</b>, F. Pelosi, M. L. Sampoli (2026). Planar Hermite quintic interpolants with prescribed arc length. <em>Applied Mathematics and Computation</em>, 532, 130264. [<a href="https://doi.org/10.1016/j.amc.2026.130264" target="_blank">Paper</a>].
 </li>
 
 <li>
@@ -101,11 +106,11 @@ A. Falini, <b>G. A. D'Inverno</b>, M. L. Sampoli, F. Mazzia (2022). Splines Para
 <li>
  <b>G. A. D’Inverno</b>, S. Brunetti,  M. L. Sampoli, D. F. Muresanu, A. Rufa, M. Bianchini (2021). Visual Sequential Search Test Analysis: An Algorithmic Approach. <em>Mathematics</em>, 9(22), 2952. [<a href="https://doi.org/10.3390/math9222952" target="_blank">Paper</a>]
 </li>
-</ul>
+</ul></div>
 
-### Conference Papers
+### Conference papers
 
-<ul>
+<div class="card-list"><ul>
 <li>
 S. N. Sadoun, <b>G. A. D'Inverno</b>, A. Boutin, F. Cottin, T. M. Laleg-Kirati (2026). Physics-Informed Neural Estimation of State and Unknown Input in Autonomic Cardiac Dynamics with Left-Invertibility Constraints. <em> 2026 European Control Conference (ECC)</em>, Reykjavík, Iceland, 2026, pp. 1795-1800. [<a href="https://ieeexplore.ieee.org/abstract/document/11625509" target="_blank">Paper</a>].
 </li>
@@ -120,11 +125,10 @@ Neural Models, volume 322 of Proceedings of Machine Learning Research, pages
 <li>
   C. Fontana, <b>G. A. D’Inverno</b>, N. Cappetti (2024). Diagnostic Enface Imaging of Retinal Vascularization: Topological Reconstruction and Intersection Identification. In: Carfagni, M., Furferi, R., Di Stefano, P., Governi, L., Gherardini, F. (eds) <em>Design Tools and Methods in Industrial Engineering III. ADM 2023.</em> Lecture Notes in Mechanical Engineering. Springer, Cham. [<a href="https://doi.org/10.1007/978-3-031-58094-9_5" target="_blank">Paper</a>]
 </li>
-</ul
->
-## Doctoral thesis
-<ul>
+</ul></div>
+## 🎓 Doctoral thesis
+<div class="card-list"><ul>
 <li>
 <em>Theoretical properties of Graph Neural Networks</em>. PhD thesis, University of Siena, 2024.  [<a href="https://hdl.handle.net/11365/1259294" target="_blank">url</a>]
 </li>
-</ul>
+</ul></div>

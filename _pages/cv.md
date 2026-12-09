@@ -9,30 +9,40 @@ redirect_from:
 
 {% include base_path %}
 
-Extended version of the CV <a href="/files/Giuseppe_Alessio_DInverno_CV.pdf" target="_blank">here</a> (last update: October 14th, 2026)
+<p class="page-intro">A short overview. The full CV is available as a PDF (last update: October 14th, 2026).</p>
 
+<p class="cta-row">
+  <a class="btn btn--primary" href="/files/Giuseppe_Alessio_DInverno_CV.pdf" target="_blank">Download full CV (PDF)</a>
+</p>
 
-Academic Appointments
-======
-* Feb 2026 - present: Postdoctoral research fellow, 
+## 💼 Academic appointments
+<div class="card-list" markdown="1">
+
+* _Feb 2026 – present_ · Postdoctoral research fellow
   * LMO, Université Paris-Saclay, Paris, France
-* Feb 2024 - Jan 2026: Postdoctoral research fellow
+* _Feb 2024 – Jan 2026_ · Postdoctoral research fellow
   * MathLab, Mathematics Area, SISSA, Trieste, Italy
 
-Education
-======
-* 2024 - Ph.D in Information Engineering & Science, University of Siena, Italy
-* 2020 - M.S. in Applied Mathematics, University of Siena, Italy 
-* 2018 - B.S. in Mathematics, University of Siena, Italy
-* 2015 - B.A. in Violin, Conservatorio "R.Franci", Siena, Italy 
+</div>
 
-  
-International mobility
-=====
-* Feb 2025 - June 2025: <em>Visiting researcher</em> at Concordia University & Montréal Institute for Learning Algorithms (MILA) (Working with Prof. S. Brugiapaglia & Prof. M. Ravanelli). Montréal (CA)
-* Feb 2023 - May 2023: <em>Visiting PhD student</em> at Montréal Institute for Learning Algorithms (MILA) (Working with Prof. M. Ravanelli & S. Brugiapaglia). Montréal (CA)
-* May 2022 - Sep 2022: <em>Visiting PhD student</em> at Biomedical Imaging Group (Working with Prof. M. Unser). EPFL, Lausanne (CH)
+## 🎓 Education
+<div class="card-list" markdown="1">
 
+* _2024_ · Ph.D. in Information Engineering & Science, University of Siena, Italy
+* _2020_ · M.S. in Applied Mathematics, University of Siena, Italy
+* _2018_ · B.S. in Mathematics, University of Siena, Italy
+* _2015_ · B.A. in Violin, Conservatorio "R. Franci", Siena, Italy
+
+</div>
+
+## ✈️ International mobility
+<div class="card-list" markdown="1">
+
+* _Feb 2025 – June 2025_ · <em>Visiting researcher</em> at Concordia University & Montréal Institute for Learning Algorithms (MILA) (Working with Prof. S. Brugiapaglia & Prof. M. Ravanelli). Montréal (CA)
+* _Feb 2023 – May 2023_ · <em>Visiting PhD student</em> at Montréal Institute for Learning Algorithms (MILA) (Working with Prof. M. Ravanelli & S. Brugiapaglia). Montréal (CA)
+* _May 2022 – Sep 2022_ · <em>Visiting PhD student</em> at Biomedical Imaging Group (Working with Prof. M. Unser). EPFL, Lausanne (CH)
+
+</div>
 
 <!-- continua a modificare
 
@@ -57,14 +67,15 @@ Awards and fellowships
 
 * 2014: <em>ERASMUS+ Programme</em> scholarship for a (1 semester) period abroad -->
 
-Reviewer for
-=====
+## 🔍 Reviewer for
+<div class="chip-list" markdown="1">
+
 * ICLR
 * NeurIPS
 * ICML
 * ECML
 * ECC
-* IEEE Transaction on Neural Network and Learning Systems
+* IEEE Transactions on Neural Networks and Learning Systems
 * Nature Communications
 * Neural Networks
 * Applied Numerical Mathematics
@@ -72,8 +83,12 @@ Reviewer for
 * Neurocomputing
 * Opuscula Mathematica
 
+</div>
 
-Scientific societies
-=====
-* from 2022: Member of "UMI-Math & AI & ML", Member of "UMI-SIMAI"
-* from 2021: Member of the "Gruppo Nazionale Calcolo Scientifico" (GNCS) of the Istituto di Alta Matematica (INdAM)
+## 🏛️ Scientific societies
+<div class="card-list" markdown="1">
+
+* _from 2022_ · Member of "UMI-Math & AI & ML", Member of "UMI-SIMAI"
+* _from 2021_ · Member of the "Gruppo Nazionale Calcolo Scientifico" (GNCS) of the Istituto di Alta Matematica (INdAM)
+
+</div>

@@ -2,6 +2,8 @@
    Custom look & feel: colour palette and motion
    ========================================================================== */
 
+$content: ":is(.page__content, .archive)";
+
 :root {
   // one colour: alpine pine-teal on a soft sage-white ground
   --accent: #0f766e;
@@ -26,16 +28,16 @@ body {
   color: var(--ink);
   }
 
-.page__content, .page__content p, .page__content li, .author__bio, .author__name {
+#{$content}, #{$content} p, #{$content} li, .author__bio, .author__name {
   color: var(--ink);
 }
 .author__urls a, .author__urls li { color: var(--ink-soft); }
-.page__content h1, .page__content h3, .page__content h4, .page__title,
+#{$content} h1, #{$content} h3, #{$content} h4, .page__title,
 .archive__item-title, .archive__item-title a, .archive__subtitle { color: var(--ink); }
 .archive__item-excerpt, .page__meta, .page__date { color: var(--ink-soft); }
 
 /* ---------- Links: animated underline ---------- */
-.page__content a:not(.btn) {
+#{$content} a:not(.btn) {
   color: var(--accent);
   text-decoration: none;
   background-image: linear-gradient(var(--accent), var(--accent));
@@ -44,7 +46,7 @@ body {
   background-repeat: no-repeat;
   transition: background-size .35s var(--ease), color .2s;
 }
-.page__content a:not(.btn):hover { background-size: 100% 1.5px; }
+#{$content} a:not(.btn):hover { background-size: 100% 1.5px; }
 
 /* ---------- Scroll progress bar ---------- */
 #scroll-progress {
@@ -111,17 +113,17 @@ body {
 .cta-row .btn--inverse:hover { border-color: var(--accent); color: var(--accent) !important; }
 
 /* ---------- Section headings ---------- */
-.page__content h2 {
+#{$content} h2 {
   color: var(--ink);
   border-bottom: none;
   margin-top: 2em; padding-bottom: .3em; position: relative;
 }
-.page__content h2::after {
+#{$content} h2::after {
   content: ""; position: absolute; left: 0; bottom: 0; height: 3px; width: 48px;
   border-radius: 3px; background: linear-gradient(90deg, var(--accent), var(--accent-2));
   transition: width .6s var(--ease);
 }
-.page__content h2.is-visible::after { width: 96px; }
+#{$content} h2.is-visible::after { width: 96px; }
 
 /* ---------- News & publications as cards ---------- */
 .card-list ul { list-style: none; margin-left: 0; padding-left: 0; }
@@ -131,7 +133,7 @@ body {
   transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s;
 }
 .card-list ul li:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); border-color: var(--accent-border); }
-.card-list ul li em:first-child { color: var(--accent); font-style: normal; font-weight: 600; font-size: .9em; }
+.card-list > ul > li > em:first-child, .card-list > ul > li > p:first-child > em:first-child { color: var(--accent); font-style: normal; font-weight: 600; font-size: .9em; }
 
 /* ---------- Reveal-on-scroll ---------- */
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
@@ -185,4 +187,56 @@ body {
   }
   .author__urls li a { padding: 0 !important; }
   .author__urls li:hover { border-color: var(--accent); }
+}
+
+
+/* ==========================================================================
+   Inner pages (Publications, Teaching, CV, Bonus): same template as homepage
+   ========================================================================== */
+
+.archive .page__title {
+  font-size: 2em; margin: .2em 0 .5em; padding-bottom: .3em; position: relative; color: var(--ink);
+}
+.archive .page__title::after {
+  content: ""; position: absolute; left: 0; bottom: 0; height: 3px; width: 64px;
+  border-radius: 3px; background: var(--accent);
+}
+.page-intro { color: var(--ink-soft); font-size: 1.02em; }
+
+#{$content} h3 {
+  font-size: 1.05em; color: var(--accent); margin: 1.6em 0 .7em;
+  text-transform: none; letter-spacing: 0;
+}
+
+/* nested lists inside a card (e.g. courses under an academic year) */
+.card-list ul li ul { margin: .4em 0 0; }
+.card-list ul li ul li {
+  background: none; border: none; box-shadow: none; border-radius: 0;
+  padding: .25em 0 .25em 1em; margin: 0; border-left: 2px solid var(--accent-border);
+  font-size: .92em; color: var(--ink-soft);
+}
+.card-list ul li ul li:hover { transform: none; box-shadow: none; }
+
+/* one card holding a whole short list */
+.card-panel {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: .9em 1.2em; box-shadow: var(--shadow); margin-bottom: 1em;
+}
+.card-panel ul { margin: 0; padding-left: 1.1em; }
+.card-panel li { margin: .35em 0; }
+
+/* pill tags (e.g. journals and conferences reviewed for) */
+.chip-list ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .45em; }
+.chip-list li {
+  font-size: .82em; padding: .35em .9em; border-radius: 999px; margin: 0;
+  background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border);
+  transition: transform .25s var(--ease), background .25s, color .25s;
+}
+.chip-list li:hover { transform: translateY(-2px); background: var(--accent); color: #fff; }
+
+/* small status label on a card, e.g. "Under review" */
+.badge {
+  display: inline-block; font-size: .72em; font-weight: 600; font-style: normal;
+  padding: .15em .6em; border-radius: 999px; margin-left: .3em; vertical-align: .1em;
+  background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border);
 }

@@ -29,7 +29,7 @@
     onScroll();
 
     // reveal-on-scroll for content blocks, with a small stagger inside lists
-    var items = document.querySelectorAll('.page__content > p, .page__content > h2, .page__content > div, .page__content li, .archive__item');
+    var items = document.querySelectorAll('.page__content > p, .page__content > h2, .page__content > div, .page__content li, .archive > p, .archive > h2, .archive > h3, .archive > .card-panel, .archive > .chip-list, .archive .card-list > ul > li, .archive__item');
     if (!('IntersectionObserver' in window)) return;
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
