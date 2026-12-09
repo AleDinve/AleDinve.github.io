@@ -1,33 +1,8 @@
-// Site look & feel: theme toggle, sticky nav, scroll progress, reveal-on-scroll, back-to-top.
+// Site look & feel: sticky nav, scroll progress, reveal-on-scroll, back-to-top.
 (function () {
-  var root = document.documentElement;
-
-  // ---- Theme (light / dark), remembered per visitor, defaults to OS setting ----
-  function storedTheme() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
-  function applyTheme(t) {
-    root.setAttribute('data-theme', t);
-    var btn = document.querySelector('.theme-toggle');
-    if (btn) { btn.textContent = t === 'dark' ? '☀️' : '🌙'; btn.setAttribute('aria-label', t === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'); }
-  }
-  var initial = storedTheme() || (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-
   function ready(fn) { document.readyState !== 'loading' ? fn() : document.addEventListener('DOMContentLoaded', fn); }
 
   ready(function () {
-    // toggle button in the navbar
-    var wrap = document.querySelector('.masthead__inner-wrap');
-    if (wrap && !document.querySelector('.theme-toggle')) {
-      var btn = document.createElement('button');
-      btn.className = 'theme-toggle'; btn.type = 'button';
-      btn.addEventListener('click', function () {
-        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        applyTheme(next);
-        try { localStorage.setItem('theme', next); } catch (e) {}
-      });
-      wrap.appendChild(btn);
-    }
-    applyTheme(initial);
-
     // highlight current page in the nav
     var here = location.pathname.replace(/\/+$/, '') || '/';
     document.querySelectorAll('.greedy-nav .visible-links a').forEach(function (a) {
@@ -71,6 +46,4 @@
     });
   });
 
-  // set theme as early as possible to avoid a flash
-  root.setAttribute('data-theme', initial);
 })();
