@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p class="page-intro">A short overview. The full CV is available as a PDF (last update: October 14th, 2026).</p>
+<p class="page-intro">A short overview. The full CV is available as a PDF (last update: December 9th, 2026).</p>
 
 <p class="cta-row">
   <a class="btn btn--primary" href="/files/Giuseppe_Alessio_DInverno_CV.pdf" target="_blank">Download full CV (PDF)</a>
@@ -88,7 +88,8 @@ Awards and fellowships
 ## 🏛️ Scientific societies
 <div class="card-list" markdown="1">
 
-* _from 2022_ · Member of "UMI-Math & AI & ML", Member of "UMI-SIMAI"
-* _from 2021_ · Member of the "Gruppo Nazionale Calcolo Scientifico" (GNCS) of the Istituto di Alta Matematica (INdAM)
+* _from 2022_ · Young Member of the Società Italiana di Matematica Applicata e Industriale (SIMAI)
+* _from 2021_ · Member of the "AI&ML&MATH" group of the Unione Matematica Italiana (UMI)
+* _from 2020_ · Young Member of the "Gruppo Nazionale Calcolo Scientifico" (GNCS) of the Istituto Nazionale di Alta Matematica (INdAM)
 
 </div>

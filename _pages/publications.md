@@ -21,7 +21,7 @@ author_profile: true
 <div class="card-list"><ul>
 
 <li>
-A. Varbella, D. Briens, B. Gjorgiev, <b>G. A. D'Inverno</b>, G. Sansavini, Priya Donti (2026). Physics-Informed Graph Neural Networks for Robust AC-Optimal Power Flow. <span class="badge">Under review</span>
+A. Varbella, D. Briens, B. Gjorgiev, <b>G. A. D'Inverno</b>, Priya Donti, G. Sansavini (2026). Physics-Informed Graph Neural Networks for Robust AC-Optimal Power Flow. <span class="badge">Under review</span>
 </li>
 
 <li> G. Masella, <b>G. A. D'Inverno</b>, M. Goldsmith, G. Rozza (2026). Evaluating passing decision-making in professional football: An enhanced MPNN approach to Receiver Selection. <span class="badge">Under review</span> [<a href="https://arxiv.org/abs/2605.25696" target="_blank">arXiv</a>]
@@ -116,10 +116,10 @@ S. N. Sadoun, <b>G. A. D'Inverno</b>, A. Boutin, F. Cottin, T. M. Laleg-Kirati (
 </li>
 
 <li>
-L. Zhou, D. Solombrino, D. Crisostomi, M. S. Bucarelli, <b>G. A. D’Inverno</b>, F. Silvestri & E. Rodolà. On Task Vectors and Gradients. Proceedings of
+L. Zhou, D. Solombrino, D. Crisostomi, M. S. Bucarelli, <b>G. A. D’Inverno</b>, F. Silvestri & E. Rodolà (2026). On Task Vectors and Gradients. <em>Proceedings of
 UniReps: the Third Edition of the Workshop on Unifying Representations in
-Neural Models, volume 322 of Proceedings of Machine Learning Research, pages
-398–417. PMLR, 06 Dec 2026. [<a href="https://raw.githubusercontent.com/mlresearch/v322/main/assets/zhou26a/zhou26a.pdf">Paper</a>]
+Neural Models</em>, volume 322 of Proceedings of Machine Learning Research, pages
+398–417. PMLR, 06 Dec 2026. [<a href="https://proceedings.mlr.press/v322/zhou26a.html" target="_blank">Paper</a>][<a href="https://arxiv.org/abs/2508.16082" target="_blank">arXiv</a>]
 </li>
 
 <li>
