@@ -8,30 +8,33 @@ redirect_from:
   - /about.html
 ---
 
-I'm a Postdoctoral Researcher in Learning Theory at the Laboratoire de Mathematiques d'Orsay (Université Paris-Saclay), working with Prof. Claire Boyer. 
+I'm a Postdoctoral Researcher in Learning Theory at the Laboratoire de Mathématiques d'Orsay (Université Paris-Saclay), working with Prof. Claire Boyer.
+
+Before that, I was a postdoc in Numerical Analysis at SISSA, Trieste, in the Mathlab group led by Prof. Gianluigi Rozza. I got my PhD in Information Engineering & Science at the University of Siena in April 2024, supervised by Maria Lucia Sampoli, Franco Scarselli and Monica Bianchini.
+
+🎻 Off the whiteboard, I'm a professional violinist (B.A. in Violin, 2015, with Luca Rinaldi) and play with several orchestras around Europe.
+
+<p class="cta-row">
+  <a class="btn btn--primary" href="/publications/">Read my papers</a>
+  <a class="btn btn--inverse" href="/files/Giuseppe_Alessio_DInverno_CV.pdf" target="_blank">Download CV</a>
+  <a class="btn btn--inverse" href="mailto:giuseppe-alessio.dinverno@universite-paris-saclay.fr">Get in touch</a>
+</p>
+
+<h2>📰 Latest news</h2>
+<div class="card-list" markdown="1">
+
+* 🎤 _[September 14-18, 2026]_ I co-organized the <b>6th Young Applied Mathematics Conference</b> in Turin this year! More info on the <a href="https://www.yamc.it" target="_blank">YAMC website</a>
+* 🧑‍🏫 _[July 13-17, 2026]_ I attended the <b>LogML Summer School</b> @ Imperial College London as a mentor! [<a href="https://www.linkedin.com/posts/giuseppe-alessio-d-inverno_it-has-definitely-been-intense-but-attending-activity-7484576176439631872-b8OU?utm_source=share&utm_medium=member_desktop&rcm=ACoAADwvodYBiHmmFxKGQUwb_M4EvZj0kKbfKy0" target="_blank">LinkedIn post</a>]
+* 🤝 _[July 15, 2026]_ I joined the organizing team of the <a href="https://sites.google.com/view/graph-learning-on-weds" target="_blank">Graph Learning On Wednesday (GLOW)</a> reading group! 
+* 🗣️ _[June 05, 2026]_ I gave the talk "Sparse polynomial approximation for surrogate modeling on networks" for the Northernmost GraphML group @ UiT – The Arctic University of Norway! [<a href="https://www.linkedin.com/posts/giuseppe-alessio-d-inverno_it-was-an-honor-and-pleasure-to-give-a-seminar-activity-7468675688787697664-z7xG?utm_source=share&utm_medium=member_desktop&rcm=ACoAADwvodYBiHmmFxKGQUwb_M4EvZj0kKbfKy0" target="_blank">LinkedIn post</a>]
 
 
-Previously, I've been a postdoctoral researcher in Numerical Analysis at SISSA, Trieste, in the Mathlab group guided by Prof. Gianluigi Rozza. 
-I got my PhD in Information Engineering & Science at University of Siena in April 2024, under the supervision of Maria Lucia Sampoli, Franco Scarselli and Monica Bianchini. 
+</div>
 
-I'm also a musician, I got my B.A. in Violin in November 2015 under the mentoring of Luca Rinaldi. I currently play with several orchestras around the Europe. 
+<h2>📄 Recent publications</h2>
+For the full list of publications, please visit the section <a href="/publications/">Publications</a>.
 
-My research interests span from _theoretical foundations of Deep Learning_ to _Scientific Computing_.
-
-<h2>Upcoming events</h2>
-
-
-
-<h2>Latest news</h2>
-* _[September 14-18, 2026]_ I co-organized the <b>6th Young Applied Mathematics Conference</b> in Turin this year! More info on the <a href="https://www.yamc.it" target="_blank">YAMC website</a>
-* _[July 13-17, 2026]_ I attended the <b>LogML Summer School</b> @Imperial College of London as a mentor! [<a href="https://www.linkedin.com/posts/giuseppe-alessio-d-inverno_it-has-definitely-been-intense-but-attending-activity-7484576176439631872-b8OU?utm_source=share&utm_medium=member_desktop&rcm=ACoAADwvodYBiHmmFxKGQUwb_M4EvZj0kKbfKy0" target="_blank">LinkedIn post</a>]
-* _[July 15, 2026]_ I joined the organizing team of the <a href="https://sites.google.com/view/graph-learning-on-weds" target="_blank">Graph Learning On Wednesday (GLOW)</a> reading group! 
-* _[June 05, 2026]_ I gave the talk "Sparse polynomial approximation for surrogate modeling on networks" for the Northernmost GraphML group @ UiT- The Arctic University of Norway! [<a href="https://www.linkedin.com/posts/giuseppe-alessio-d-inverno_it-was-an-honor-and-pleasure-to-give-a-seminar-activity-7468675688787697664-z7xG?utm_source=share&utm_medium=member_desktop&rcm=ACoAADwvodYBiHmmFxKGQUwb_M4EvZj0kKbfKy0" target="_blank">LinkedIn post</a>]
-
-
-<h2>Recent publications</h2>
-For the full list of publications, please visit the section <a href="https://AleDinve.github.io/publications/">Publications</a>.
-
+<div class="card-list">
 <ul>
 
 <li> 
@@ -42,14 +45,14 @@ F. Tamburlin, G. Canali, <b>G. A. D'Inverno</b>, N. Demo, A. Mola, G. Rozza (202
 S. N. Sadoun, <b>G. A. D'Inverno</b>, A. Boutin, F. Cottin, T. M. Laleg-Kirati (2026). Physics-Informed Neural Estimation of State and Unknown Input in Autonomic Cardiac Dynamics with Left-Invertibility Constraints. <em> 2026 European Control Conference (ECC)</em>, Reykjavík, Iceland, 2026, pp. 1795-1800. [<a href="https://ieeexplore.ieee.org/abstract/document/11625509" target="_blank">Paper</a>].
 </li>
 
-<li> D. Bagno, <b>G. A. D'Inverno</b>, F. Pelosi, M. L. Sampoli (2026). Planar Hermite quintic interpolants with prescribed arc length. <em>Applied Mathematics</em> and Computation, 532, 130264. [<a href="https://doi.org/10.1016/j.amc.2026.130264" target="_blank">Paper</a>].
+<li> D. Bagno, <b>G. A. D'Inverno</b>, F. Pelosi, M. L. Sampoli (2026). Planar Hermite quintic interpolants with prescribed arc length. <em>Applied Mathematics and Computation</em>, 532, 130264. [<a href="https://doi.org/10.1016/j.amc.2026.130264" target="_blank">Paper</a>].
 </li>
 <li>
 <b>G. A. D'Inverno</b>, K. Ajavon, S. Brugiapaglia (2026). Surrogate models for Diffusion on Graphs via Sparse Polynomials. <em>Journal of Scientific Computing</em>, 108, 36. [<a href="https://doi.org/10.1007/s10915-026-03353-1" target="_blank">Paper</a>][<a href="https://github.com/k-yoan/surrogate_graph_diffusion" target="_blank">Code</a>].
 </li>
 
 <li>
-L. Chiantini, <b>G. A. D'Inverno</b>, S. Marziali (2026). Product Of Tensors and Description of Networks. Advances in Applied Mathematics, 180, 103117. [<a href="https://doi.org/10.1016/j.aam.2026.103117" target="_blank">Paper</a>][<a href="https://github.com/MarzialiS/BMP-Network" target="_blank">Code</a>]. 
+L. Chiantini, <b>G. A. D'Inverno</b>, S. Marziali (2026). Product Of Tensors and Description of Networks. <em>Advances in Applied Mathematics</em>, 180, 103117. [<a href="https://doi.org/10.1016/j.aam.2026.103117" target="_blank">Paper</a>][<a href="https://github.com/MarzialiS/BMP-Network" target="_blank">Code</a>]. 
 </li>
 
 
@@ -57,15 +60,16 @@ L. Chiantini, <b>G. A. D'Inverno</b>, S. Marziali (2026). Product Of Tensors and
 <b>G. A. D'Inverno</b>, Z. Hu, L. Davy, M. Unser, G. Rozza, J. Dong (2026). Revisiting Deep Information Propagation: Fractal Frontier and Finite-size Effects. <em>Neural Networks</em>, 202, 109013. [<a href="https://doi.org/10.1016/j.neunet.2026.109013" target="_blank">Paper</a>][<a href="https://github.com/jon-dong/fractal-deep-info-prop" target="_blank">Code</a>].
 </li> -->
 </ul>
+</div>
 
 
-<h2>About me</h2>
+<h2>🏔️ Beyond research</h2>
 
-I am a Christian, all my lifestyle is based on my faith. I enjoy playing a lot of instruments besides the violin: viola, piano, electric bass, guitar, ukulele, and last but not least, the mandolin. I really enjoy hiking; as a matter of fact, in love with the Swiss mountains!
+I'm a Christian, and my faith shapes the way I live. Besides the violin, I play viola, piano, electric bass, guitar, ukulele and, last but not least, the mandolin. When I'm not doing maths or music, you'll probably find me hiking: I'm in love with the Swiss mountains!
 
 
-<h2>Contact info </h2>
-You can send me an email at:
+<h2>✉️ Contact</h2>
+Open to collaborations, talks and visits. Email me at:
 _giuseppe [dash] alessio [dot] dinverno [at] universite [dash] paris [dash] saclay [dot] fr_
 
 

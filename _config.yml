@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Home"
 title_separator          : "-"
 name                     : &name "Giuseppe Alessio D'Inverno"
-description              : &description "My personal website"
+description              : &description "Giuseppe Alessio D'Inverno – postdoc in learning theory and scientific machine learning at Université Paris-Saclay."
 url                      : https://AleDinve.github.io 
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "AleDinve.github.io"
@@ -62,7 +62,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : "foto_profilo.jpg" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Giuseppe Alessio D'Inverno, PhD"
   avatar           : "foto_profilo.jpg"
-  bio              : "Postdoc Researcher @ LMO, Université Paris-Saclay"
+  bio              : "Postdoc in Learning Theory @ LMO, Université Paris-Saclay · Mathematician & violinist"
   location         : "Paris, France"
   employer         :
   pubmed           : 
@@ -102,7 +102,7 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : #"giuseppe-alessio-d-inverno"
+  linkedin         : "giuseppe-alessio-d-inverno"
   orcid            : "https://orcid.org/0000-0001-7367-4354"
   pinterest        :
   soundcloud       :
