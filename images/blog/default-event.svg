@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A speaker presenting slides to an audience">
+  <rect width="240" height="180" rx="14" fill="#e6f2f0"/>
+  <rect x="40" y="24" width="160" height="86" rx="6" fill="#fff" stroke="#b7dbd5" stroke-width="2"/>
+  <path d="M56 92 L84 66 L104 80 L134 48 L182 92 Z" fill="#7fb7ae"/>
+  <circle cx="160" cy="46" r="9" fill="#0f766e"/>
+  <g fill="#0f766e">
+    <circle cx="64" cy="134" r="10"/><path d="M48 168 C 48 150, 80 150, 80 168 Z"/>
+    <circle cx="120" cy="134" r="10"/><path d="M104 168 C 104 150, 136 150, 136 168 Z"/>
+    <circle cx="176" cy="134" r="10"/><path d="M160 168 C 160 150, 192 150, 192 168 Z"/>
+  </g>
+</svg>

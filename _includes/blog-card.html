@@ -1,0 +1,12 @@
+{% assign post = include.post %}
+{% assign kind = post.kind | default: "news" %}
+{% if post.image %}{% assign img = post.image %}{% else %}{% assign img = "/images/blog/default-" | append: kind | append: ".svg" %}{% endif %}
+<article class="post-card" data-kind="{{ kind }}">
+  <a class="post-card__thumb" href="{{ base_path }}{{ post.url }}" tabindex="-1" aria-hidden="true"><img src="{{ base_path }}{{ img }}" alt="" loading="lazy"></a>
+  <div class="post-card__body">
+    <p class="post-card__meta"><span class="badge">{% if kind == "paper" %}Paper{% elsif kind == "event" %}Event{% else %}News{% endif %}</span> <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
+    <h3 class="post-card__title"><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></h3>
+    <p class="post-card__excerpt">{{ post.excerpt | strip_html | truncatewords: 34 }}</p>
+    <a class="post-card__more" href="{{ base_path }}{{ post.url }}">Read more →</a>
+  </div>
+</article>

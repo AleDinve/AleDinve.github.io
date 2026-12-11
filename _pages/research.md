@@ -94,7 +94,7 @@ author_profile: true
     <p class="topic-meta"><b>Related projects:</b> INdAM-GNCS Project 2026 “Quasi-Interpolazione Spline: a smooth joint per modelli differenziali, integrali e geometrici” (coordinator: A. Falini); INdAM-GNCS Project 2022 “Verso nuove frontiere dell’analisi isogeometrica” (coordinator: F. Pelosi)</p>
     <p class="topic-meta"><b>Related publications:</b></p>
     <ul class="topic-pubs">
-      <li><a href="https://doi.org/10.1016/j.amc.2026.130264" target="_blank">Planar Hermite quintic interpolants with prescribed arc length</a> <span class="pub-venue">(Applied Mathematics and Computation, 2026)</span></li>
+      <li><a href="https://doi.org/10.1016/j.amc.2026.130264" target="_blank">Planar Hermite quintic interpolants with prescribed arc length</a> <span class="pub-venue">(Applied Mathematics and Computation, 2027)</span></li>
       <li><a href="https://doi.org/10.1007/s00366-025-02144-w" target="_blank">Hierarchical matrices for 3D Helmholtz problems in the multi-patch IgA-BEM setting</a> <span class="pub-venue">(Engineering with Computers, 2025)</span></li>
     </ul>
   </div>

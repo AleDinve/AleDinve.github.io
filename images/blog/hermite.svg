@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A curve joining two points with given end directions and a fixed length">
+  <rect width="240" height="180" rx="14" fill="#e6f2f0"/>
+  <defs><marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#0b4f49"/></marker></defs>
+  <path d="M40 135 C 70 40, 160 160, 200 50" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M40 135 C 70 40, 160 160, 200 50" fill="none" stroke="#e6f2f0" stroke-width="1.5" stroke-dasharray="2 9"/>
+  <line x1="40" y1="135" x2="58" y2="85" stroke="#0b4f49" stroke-width="2.5" marker-end="url(#t)"/>
+  <line x1="200" y1="50" x2="214" y2="14" stroke="#0b4f49" stroke-width="2.5" marker-end="url(#t)"/>
+  <circle cx="40" cy="135" r="6" fill="#fff" stroke="#0b4f49" stroke-width="2.5"/>
+  <circle cx="200" cy="50" r="6" fill="#fff" stroke="#0b4f49" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,28 @@
+---
+layout: archive
+title: "Blog"
+permalink: /blog/
+author_profile: true
+---
+
+{% include base_path %}
+
+<p class="page-intro">News about my recent papers and the events I take part in: conferences, workshops, schools and talks.</p>
+
+<div class="blog-filters" role="group" aria-label="Show posts of one kind">
+  <button type="button" class="is-active" data-filter="all">All</button>
+  <button type="button" data-filter="paper">Papers</button>
+  <button type="button" data-filter="event">Events</button>
+</div>
+
+{% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+<nav class="topic-jump" aria-label="Posts by year">
+{% for y in years %}  <a href="#y{{ y.name }}">{{ y.name }}</a>
+{% endfor %}</nav>
+
+{% for y in years %}
+<h2 class="blog-year" id="y{{ y.name }}">{{ y.name }}</h2>
+<div class="post-list">
+{% for post in y.items %}{% include blog-card.html post=post %}
+{% endfor %}</div>
+{% endfor %}

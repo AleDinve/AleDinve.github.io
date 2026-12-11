@@ -23,13 +23,14 @@ Before that, I was a postdoc in Numerical Analysis at SISSA, Trieste, in the Mat
 <h2>📰 Latest news</h2>
 <div class="card-list" markdown="1">
 
-* 🎤 _[September 14-18, 2026]_ I co-organized the <b>6th Young Applied Mathematics Conference</b> in Turin this year! More info on the <a href="https://www.yamc.it" target="_blank">YAMC website</a>
-* 🧑‍🏫 _[July 13-17, 2026]_ I attended the <b>LogML Summer School</b> @ Imperial College London as a mentor!
-* 🤝 _[July 15, 2026]_ I joined the organizing team of the <a href="https://sites.google.com/view/graph-learning-on-weds" target="_blank">Graph Learning On Wednesday (GLOW)</a> reading group! 
-* 🗣️ _[June 05, 2026]_ I gave the talk "Sparse polynomial approximation for surrogate modeling on networks" for the Northernmost GraphML group @ UiT – The Arctic University of Norway!
-
+* 🎤 _[September 14-18, 2026]_ I co-organized the <b>6th Young Applied Mathematics Conference</b> in Turin this year! More info on the <a href="https://www.yamc.it" target="_blank">YAMC website</a>. [<a href="/posts/2026/09/yamc-2026/">Read the post</a>]
+* 🧑‍🏫 _[July 13-17, 2026]_ I attended the <b>LogML Summer School</b> @ Imperial College London as a mentor! [<a href="/posts/2026/07/logml-summer-school/">Read the post</a>]
+* 🤝 _[July 15, 2026]_ I joined the organizing team of the <a href="https://sites.google.com/view/graph-learning-on-weds" target="_blank">Graph Learning On Wednesday (GLOW)</a> reading group! [<a href="/posts/2026/07/glow-reading-group/">Read the post</a>]
+* 🗣️ _[June 05, 2026]_ I gave the talk "Sparse polynomial approximation for surrogate modeling on networks" for the Northernmost GraphML group @ UiT – The Arctic University of Norway! [<a href="/posts/2026/06/uit-tromso-seminar/">Read the post</a>]
 
 </div>
+
+<p class="news-more"><a href="/blog/">All news on the Blog →</a></p>
 
 <h2>📄 Recent publications</h2>
 For the full list of publications, please visit the section <a href="/publications/">Publications</a>.
@@ -45,7 +46,7 @@ F. Tamburlin, G. Canali, <b>G. A. D'Inverno</b>, N. Demo, A. Mola, G. Rozza (202
 S. N. Sadoun, <b>G. A. D'Inverno</b>, A. Boutin, F. Cottin, T. M. Laleg-Kirati (2026). Physics-Informed Neural Estimation of State and Unknown Input in Autonomic Cardiac Dynamics with Left-Invertibility Constraints. <em> 2026 European Control Conference (ECC)</em>, Reykjavík, Iceland, 2026, pp. 1795-1800. [<a href="https://ieeexplore.ieee.org/abstract/document/11625509" target="_blank">Paper</a>].
 </li>
 
-<li> D. Bagno, <b>G. A. D'Inverno</b>, F. Pelosi, M. L. Sampoli (2026). Planar Hermite quintic interpolants with prescribed arc length. <em>Applied Mathematics and Computation</em>, 532, 130264. [<a href="https://doi.org/10.1016/j.amc.2026.130264" target="_blank">Paper</a>].
+<li> D. Bagno, <b>G. A. D'Inverno</b>, F. Pelosi, M. L. Sampoli (2027). Planar Hermite quintic interpolants with prescribed arc length. <em>Applied Mathematics and Computation</em>, 532, 130264. [<a href="https://doi.org/10.1016/j.amc.2026.130264" target="_blank">Paper</a>].
 </li>
 <li>
 <b>G. A. D'Inverno</b>, K. Ajavon, S. Brugiapaglia (2026). Surrogate models for Diffusion on Graphs via Sparse Polynomials. <em>Journal of Scientific Computing</em>, 108, 36. [<a href="https://doi.org/10.1007/s10915-026-03353-1" target="_blank">Paper</a>][<a href="https://github.com/k-yoan/surrogate_graph_diffusion" target="_blank">Code</a>].
@@ -63,7 +64,7 @@ L. Chiantini, <b>G. A. D'Inverno</b>, S. Marziali (2026). Product Of Tensors and
 </div>
 
 
-<h2>🏔️ Beyond research</h2>
+<h2>✨ Beyond research</h2>
 
 I'm a Christian, and my faith shapes the way I live. Besides the violin, I play viola, piano, electric bass, guitar, ukulele and, last but not least, the mandolin. When I'm not doing maths or music, you'll probably find me hiking: I'm in love with the Swiss mountains!
 

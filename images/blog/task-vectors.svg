@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Several task vectors adding up to one combined step">
+  <rect width="240" height="180" rx="14" fill="#e6f2f0"/>
+  <defs><marker id="h" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#0f766e"/></marker>
+  <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#7fb7ae"/></marker></defs>
+  <circle cx="40" cy="140" r="6" fill="#0b4f49"/>
+  <line x1="40" y1="140" x2="110" y2="112" stroke="#7fb7ae" stroke-width="4" stroke-linecap="round" marker-end="url(#g)"/>
+  <line x1="110" y1="112" x2="150" y2="58" stroke="#7fb7ae" stroke-width="4" stroke-linecap="round" marker-end="url(#g)"/>
+  <line x1="150" y1="58" x2="204" y2="40" stroke="#7fb7ae" stroke-width="4" stroke-linecap="round" marker-end="url(#g)"/>
+  <line x1="40" y1="140" x2="200" y2="42" stroke="#0f766e" stroke-width="4" stroke-dasharray="8 6" stroke-linecap="round" marker-end="url(#h)"/>
+</svg>

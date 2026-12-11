@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A paper with formulas and a plot">
+  <rect width="240" height="180" rx="14" fill="#e6f2f0"/>
+  <rect x="62" y="22" width="116" height="146" rx="8" fill="#fff" stroke="#b7dbd5" stroke-width="2"/>
+  <rect x="78" y="38" width="62" height="8" rx="4" fill="#0f766e"/>
+  <g fill="#cfe6e2"><rect x="78" y="56" width="84" height="5" rx="2.5"/><rect x="78" y="66" width="76" height="5" rx="2.5"/><rect x="78" y="76" width="80" height="5" rx="2.5"/></g>
+  <rect x="78" y="90" width="84" height="44" rx="5" fill="#e6f2f0"/>
+  <path d="M84 126 C 100 124, 108 98, 122 104 S 146 96, 156 98" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-linecap="round"/>
+  <g fill="#cfe6e2"><rect x="78" y="142" width="84" height="5" rx="2.5"/><rect x="78" y="152" width="60" height="5" rx="2.5"/></g>
+</svg>

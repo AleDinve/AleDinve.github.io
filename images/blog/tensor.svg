@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A three-way tensor drawn as a cube of entries">
+  <rect width="240" height="180" rx="14" fill="#e6f2f0"/>
+  <rect x="66" y="52" width="31" height="31" rx="3" fill="#0f766e"/>
+  <rect x="66" y="86" width="31" height="31" rx="3" fill="#7fb7ae"/>
+  <rect x="66" y="120" width="31" height="31" rx="3" fill="#0f766e"/>
+  <rect x="100" y="52" width="31" height="31" rx="3" fill="#7fb7ae"/>
+  <rect x="100" y="86" width="31" height="31" rx="3" fill="#0f766e"/>
+  <rect x="100" y="120" width="31" height="31" rx="3" fill="#7fb7ae"/>
+  <rect x="134" y="52" width="31" height="31" rx="3" fill="#0f766e"/>
+  <rect x="134" y="86" width="31" height="31" rx="3" fill="#7fb7ae"/>
+  <rect x="134" y="120" width="31" height="31" rx="3" fill="#0f766e"/>
+  <path d="M66 49 l16 -16 h31 l-16 16 z" fill="#b7dbd5"/>
+  <path d="M100 49 l16 -16 h31 l-16 16 z" fill="#b7dbd5"/>
+  <path d="M134 49 l16 -16 h31 l-16 16 z" fill="#b7dbd5"/>
+  <path d="M165 52 l16 -16 v31 l-16 16 z" fill="#cfe6e2"/>
+  <path d="M165 86 l16 -16 v31 l-16 16 z" fill="#cfe6e2"/>
+  <path d="M165 120 l16 -16 v31 l-16 16 z" fill="#cfe6e2"/>
+
+</svg>

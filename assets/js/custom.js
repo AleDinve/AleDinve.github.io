@@ -28,8 +28,28 @@
     window.addEventListener('scroll', function () { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
     onScroll();
 
+    // blog: filter posts by kind (papers / events)
+    var filters = document.querySelectorAll('.blog-filters button');
+    filters.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var f = btn.getAttribute('data-filter');
+        filters.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
+        document.querySelectorAll('.post-list').forEach(function (list) {
+          var shown = 0;
+          list.querySelectorAll('.post-card').forEach(function (card) {
+            var hide = f !== 'all' && card.getAttribute('data-kind') !== f;
+            card.classList.toggle('is-hidden', hide);
+            if (!hide) shown++;
+          });
+          list.classList.toggle('is-hidden', shown === 0);
+          var h = list.previousElementSibling;
+          if (h && h.classList.contains('blog-year')) h.classList.toggle('is-hidden', shown === 0);
+        });
+      });
+    });
+
     // reveal-on-scroll for content blocks, with a small stagger inside lists
-    var items = document.querySelectorAll('.page__content > p, .page__content > h2, .page__content > div, .page__content li, .archive > p, .archive > h2, .archive > h3, .archive > .card-panel, .archive > .chip-list, .archive > .research-topic, .archive .card-list > ul > li, .archive__item');
+    var items = document.querySelectorAll('.page__content > p, .page__content > h2, .page__content > div, .page__content li, .archive > p, .archive > h2, .archive > h3, .archive > .card-panel, .archive > .chip-list, .archive > .research-topic, .archive .card-list > ul > li, .archive .post-card, .archive__item');
     if (!('IntersectionObserver' in window)) return;
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
