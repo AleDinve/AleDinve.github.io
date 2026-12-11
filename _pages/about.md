@@ -12,7 +12,7 @@ I'm a Postdoctoral Researcher in Learning Theory at the Laboratoire de Mathémat
 
 Before that, I was a postdoc in Numerical Analysis at SISSA, Trieste, in the Mathlab group led by Prof. Gianluigi Rozza. I got my PhD in Information Engineering & Science at the University of Siena in April 2024, supervised by Maria Lucia Sampoli, Franco Scarselli and Monica Bianchini.
 
-🎻 Off the whiteboard, I'm a professional violinist (B.A. in Violin, 2015, with Luca Rinaldi) and play with several orchestras around Europe.
+🎻 Off the whiteboard, I'm a professional violinist (B.A. in Violin, 2015, with Luca Rinaldi). I've been playing and still play with several orchestras around Europe.
 
 <p class="cta-row">
   <a class="btn btn--primary" href="/publications/">Read my papers</a>
