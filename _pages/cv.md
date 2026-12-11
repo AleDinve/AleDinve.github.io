@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p class="page-intro">A short overview. The full CV is available as a PDF (last update: December 9th, 2026).</p>
+<p class="page-intro">A short overview. The full CV is available as a PDF (last update: December 11th, 2026).</p>
 
 <p class="cta-row">
   <a class="btn btn--primary" href="/files/Giuseppe_Alessio_DInverno_CV.pdf" target="_blank">Download full CV (PDF)</a>
