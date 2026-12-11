@@ -7,7 +7,7 @@ author_profile: true
 
 {% include base_path %}
 
-<p class="page-intro">My research sits between learning theory and scientific computing. I study what neural networks, and graph neural networks in particular, can and cannot learn, and I use this understanding to build fast and reliable surrogate models for problems from physics, engineering and medicine.</p>
+<p class="page-intro">My research sits between learning theory and scientific computing. I study what neural networks can and cannot learn, and I use this understanding to build fast and reliable surrogate models for problems from physics, engineering and medicine.</p>
 
 <nav class="topic-jump" aria-label="Research topics">
   <a href="#scientific-ml">Scientific ML</a>
