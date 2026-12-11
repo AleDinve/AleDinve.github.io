@@ -24,9 +24,9 @@ Before that, I was a postdoc in Numerical Analysis at SISSA, Trieste, in the Mat
 <div class="card-list" markdown="1">
 
 * 🎤 _[September 14-18, 2026]_ I co-organized the <b>6th Young Applied Mathematics Conference</b> in Turin this year! More info on the <a href="https://www.yamc.it" target="_blank">YAMC website</a>
-* 🧑‍🏫 _[July 13-17, 2026]_ I attended the <b>LogML Summer School</b> @ Imperial College London as a mentor! [<a href="https://www.linkedin.com/posts/giuseppe-alessio-d-inverno_it-has-definitely-been-intense-but-attending-activity-7484576176439631872-b8OU?utm_source=share&utm_medium=member_desktop&rcm=ACoAADwvodYBiHmmFxKGQUwb_M4EvZj0kKbfKy0" target="_blank">LinkedIn post</a>]
+* 🧑‍🏫 _[July 13-17, 2026]_ I attended the <b>LogML Summer School</b> @ Imperial College London as a mentor!
 * 🤝 _[July 15, 2026]_ I joined the organizing team of the <a href="https://sites.google.com/view/graph-learning-on-weds" target="_blank">Graph Learning On Wednesday (GLOW)</a> reading group! 
-* 🗣️ _[June 05, 2026]_ I gave the talk "Sparse polynomial approximation for surrogate modeling on networks" for the Northernmost GraphML group @ UiT – The Arctic University of Norway! [<a href="https://www.linkedin.com/posts/giuseppe-alessio-d-inverno_it-was-an-honor-and-pleasure-to-give-a-seminar-activity-7468675688787697664-z7xG?utm_source=share&utm_medium=member_desktop&rcm=ACoAADwvodYBiHmmFxKGQUwb_M4EvZj0kKbfKy0" target="_blank">LinkedIn post</a>]
+* 🗣️ _[June 05, 2026]_ I gave the talk "Sparse polynomial approximation for surrogate modeling on networks" for the Northernmost GraphML group @ UiT – The Arctic University of Norway!
 
 
 </div>

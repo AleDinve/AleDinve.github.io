@@ -29,13 +29,13 @@
     onScroll();
 
     // reveal-on-scroll for content blocks, with a small stagger inside lists
-    var items = document.querySelectorAll('.page__content > p, .page__content > h2, .page__content > div, .page__content li, .archive > p, .archive > h2, .archive > h3, .archive > .card-panel, .archive > .chip-list, .archive .card-list > ul > li, .archive__item');
+    var items = document.querySelectorAll('.page__content > p, .page__content > h2, .page__content > div, .page__content li, .archive > p, .archive > h2, .archive > h3, .archive > .card-panel, .archive > .chip-list, .archive > .research-topic, .archive .card-list > ul > li, .archive__item');
     if (!('IntersectionObserver' in window)) return;
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    }, { rootMargin: '0px 0px -40px 0px', threshold: 0 });
     items.forEach(function (el) {
       el.classList.add('reveal');
       if (el.tagName === 'LI') {
