@@ -260,7 +260,7 @@ body {
 }
 .research-topic:hover { box-shadow: var(--shadow-hover); border-color: var(--accent-border); }
 .research-topic h2 { margin-top: .8em; }
-.topic-body { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 1.2em; align-items: start; }
+.topic-body { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 1.1em; align-items: start; }
 .topic-figure { width: 100%; height: auto; border-radius: 12px; display: block; }
 .topic-text p { margin-top: 0; }
 .topic-meta { font-size: .9em; margin: .5em 0; color: var(--ink-soft); }
@@ -270,6 +270,6 @@ body {
 .pub-venue { color: var(--ink-soft); }
 @media (max-width: 600px) {
   .research-topic { padding: .3em 1em 1em; }
-  .topic-body { grid-template-columns: minmax(0, 1fr); }
-  .topic-figure { max-width: 260px; }
+  .topic-body { grid-template-columns: 88px minmax(0, 1fr); gap: .8em; } // picture stays beside the text on phones
+  .topic-figure { border-radius: 8px; }
 }
