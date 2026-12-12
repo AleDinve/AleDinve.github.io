@@ -259,7 +259,8 @@ body {
   transition: box-shadow .3s var(--ease), border-color .3s;
 }
 .research-topic:hover { box-shadow: var(--shadow-hover); border-color: var(--accent-border); }
-.research-topic h2 { margin-top: .8em; }
+.research-topic h2 { margin-top: .8em; padding-bottom: 0; }
+.research-topic h2::after { display: none; }
 .topic-body { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 1.1em; align-items: start; }
 .topic-figure { width: 100%; height: auto; border-radius: 12px; display: block; }
 .topic-text p { margin-top: 0; }
@@ -324,3 +325,31 @@ body {
   .page__content .figure-side { float: none; width: 100%; margin: 1em 0; }
 }
 .news-more { margin: .2em 0 0; font-weight: 600; font-size: .95em; }
+
+/* ---------- Phones: every page in a swipeable row instead of a hidden menu ---------- */
+@media (max-width: 767px) {
+  .greedy-nav { min-width: 0; }
+  .greedy-nav button, .greedy-nav .hidden-links { display: none !important; }
+  .greedy-nav .visible-links {
+    display: flex; width: 100%;
+    overflow-x: auto; overflow-y: hidden;
+    -webkit-overflow-scrolling: touch; scrollbar-width: none;
+    scroll-snap-type: x proximity;
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 36px), transparent);
+            mask-image: linear-gradient(90deg, #000 calc(100% - 36px), transparent);
+  }
+  .greedy-nav .visible-links::-webkit-scrollbar { display: none; }
+  .greedy-nav .visible-links.is-scrolled {
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 36px, #000 calc(100% - 36px), transparent);
+            mask-image: linear-gradient(90deg, transparent, #000 36px, #000 calc(100% - 36px), transparent);
+  }
+  .greedy-nav .visible-links.at-end { -webkit-mask-image: none; mask-image: none; }
+  .greedy-nav .visible-links.is-scrolled.at-end {
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 36px);
+            mask-image: linear-gradient(90deg, transparent, #000 36px);
+  }
+  .greedy-nav .visible-links li { display: block; flex: none; scroll-snap-align: start; }
+  .greedy-nav .visible-links a { margin: 0 .75rem; padding: .7rem 0; font-size: .92em; white-space: nowrap; }
+  .greedy-nav .visible-links li:last-child a { margin-right: 1.5rem; }
+  .greedy-nav .visible-links li.masthead__menu-item--lg { padding-right: 0; }
+}

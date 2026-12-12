@@ -10,6 +10,20 @@
       if (p === here && p !== '/') a.classList.add('is-active');
     });
 
+    // phones: keep the current page in view in the swipeable menu, and fade the edges that hide more links
+    var row = document.querySelector('.greedy-nav .visible-links');
+    if (row) {
+      var cur = row.querySelector('a.is-active');
+      if (cur && row.scrollWidth > row.clientWidth) row.scrollLeft = cur.parentNode.offsetLeft - (row.clientWidth - cur.parentNode.offsetWidth) / 2;
+      var edges = function () {
+        row.classList.toggle('is-scrolled', row.scrollLeft > 4);
+        row.classList.toggle('at-end', row.scrollLeft + row.clientWidth >= row.scrollWidth - 4);
+      };
+      row.addEventListener('scroll', edges, { passive: true });
+      window.addEventListener('resize', edges);
+      edges();
+    }
+
     // progress bar + back-to-top
     var bar = document.createElement('div'); bar.id = 'scroll-progress'; document.body.appendChild(bar);
     var top = document.createElement('button'); top.id = 'back-to-top'; top.type = 'button';
